@@ -9,7 +9,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     'lbh-sdk-js-v031.html',
     'lbh-protocol-android-termux.html',
     'lbh-heartbeat-resilient-edge-agents.html',
-    'baldor-de-la-habana-a-latinoamerica.html'
+    'baldor-de-la-habana-a-latinoamerica.html',
+    'the-illusion-of-the-edge.html'
   ];
 
   for (const file of posts) {
